@@ -1,6 +1,6 @@
-# 🧠 AI Complaint & Issue Tracking System
+# AI Complaint & Issue Tracking System
 
-## 📌 Project Overview
+## Project Overview
 
 The **AI Complaint & Issue Tracking System** is a full-stack web application designed to streamline the process of submitting, managing, and resolving complaints.
 
@@ -8,7 +8,7 @@ The system combines a **modern user interface**, **secure backend architecture**
 
 ---
 
-## 🎯 Objectives
+## Objectives
 
 - Simplify complaint submission and tracking
 - Provide structured complaint management for administrators
@@ -18,9 +18,9 @@ The system combines a **modern user interface**, **secure backend architecture**
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
-### 👤 User Module
+###  User Module
 
 - Secure user registration and login (JWT-based authentication)
 - Submit complaints with title and description
@@ -38,7 +38,7 @@ The system combines a **modern user interface**, **secure backend architecture**
 
 ---
 
-### 🛠️ Admin Module
+### Admin Module
 
 - Secure admin login
 - View all complaints in centralized dashboard
@@ -49,7 +49,7 @@ The system combines a **modern user interface**, **secure backend architecture**
 
 ---
 
-### 🤖 AI Integration (OpenAI API)
+###  AI Integration (OpenAI API)
 
 The system integrates **OpenAI API** for intelligent processing:
 
